@@ -2,3 +2,4 @@ Hello! My name is Ketevan.
 I am from Georgia.
 I am interested in tourism and technology.
 I am learning web development and Git.
+My dream is to become a successful web developer.
