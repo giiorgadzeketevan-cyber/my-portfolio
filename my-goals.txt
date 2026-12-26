@@ -5,3 +5,4 @@ My Goals for 2027:
 3. Learn JavaScript.
 4. Improve my Git and GitHub skills.
 5. Develop my own website.
+6. Find a job in web development.
